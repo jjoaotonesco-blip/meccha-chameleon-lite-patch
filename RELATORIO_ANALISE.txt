@@ -1,0 +1,59 @@
+MECCHA CHAMELEON - ANALISE LITE/PERFORMANCE
+Data: 2026-07-02
+
+RESULTADO
+- O jogo nao e Unity.
+- Engine confirmada: Unreal Engine 5.6 (build ++UE5+Release-5.6-CL-44394996).
+- Projeto interno: Chameleon; executavel interno: PenguinHotel-Win64-Shipping.exe.
+
+EVIDENCIAS
+- Estrutura Unreal: Engine, Chameleon/Binaries/Win64 e Chameleon/Content/Paks.
+- Conteudo empacotado em Chameleon-Windows.pak/.ucas/.utoc.
+- Nao existe pasta *_Data nem os ficheiros Unity boot.config,
+  globalgamemanagers, QualitySettings ou PlayerPrefs deste jogo.
+
+CONFIGURACAO GRAFICA ATIVA
+Local:
+%LOCALAPPDATA%\Chameleon\Saved\Config\Windows\GameUserSettings.ini
+
+Antes do patch, o ficheiro continha:
+- sg.ResolutionQuality=0
+- sg.ViewDistanceQuality=3
+- sg.AntiAliasingQuality=4
+- sg.ShadowQuality=4
+- sg.GlobalIlluminationQuality=4
+- sg.ReflectionQuality=4
+- sg.PostProcessQuality=3
+- sg.TextureQuality=4
+- sg.EffectsQuality=4
+- sg.ShadingQuality=4
+
+Isto confirma que o estado gravado pelo jogo nao correspondia a um preset Low
+real: quase todos os grupos estavam em High/Epic/Cinematic.
+
+PATCH APLICADO
+- GameUserSettings.ini: grupos de escalabilidade em 0 (Low), view distance 1
+  e render scale 67%.
+- Engine.ini: overrides seguros [SystemSettings] para mip bias/texturas,
+  anisotropic filtering, AA, sombras, bloom, motion blur, AO, reflexos,
+  depth of field, lens flare, volumetric fog e material/detail quality.
+- A resolucao escolhida pelo utilizador foi preservada.
+- Saves e PENGUINHOTEL_SETTING.sav nao foram alterados.
+
+SEGURANCA E INTEGRIDADE
+- Nenhum executavel, DLL, pacote Steam, ficheiro de rede, DRM ou anti-cheat
+  foi alterado.
+- SHA-256 antes/depois confirmou inalterados:
+  PenguinHotel.exe
+  PenguinHotel-Win64-Shipping.exe
+  Chameleon-Windows.pak
+  Chameleon-Windows.ucas
+  Chameleon-Windows.utoc
+- O restauro foi testado: GameUserSettings.ini regressou ao SHA-256 original
+  e o Engine.ini criado pelo patch foi removido; depois o Lite foi reaplicado.
+
+BACKUP ATIVO
+%LOCALAPPDATA%\Chameleon\MecchaLitePatch\Backups\20260702-121544-762
+
+ESTADO FINAL
+Modo Lite aplicado.

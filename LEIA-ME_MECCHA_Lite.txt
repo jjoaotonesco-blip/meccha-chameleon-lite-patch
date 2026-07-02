@@ -1,0 +1,29 @@
+MECCHA CHAMELEON - Lite/Performance Patch 1.0
+
+COMO USAR
+1. Fecha o jogo.
+2. Executa Abrir_MECCHA_Lite_Patch.cmd.
+3. Escolhe 1 para aplicar ou 2 para restaurar.
+
+O QUE ALTERA
+- Apenas os ficheiros de configuracao do utilizador em:
+  %LOCALAPPDATA%\Chameleon\Saved\Config\Windows
+- GameUserSettings.ini: grupos de qualidade Unreal em Low e render scale 67%.
+- Engine.ini: texturas com mip bias 2.5, anisotropic filtering off, AA off,
+  shadows off, bloom off, motion blur off, ambient occlusion off,
+  reflections off e pos-processamento reduzido.
+
+BACKUP E RESTAURO
+- Antes da primeira alteracao e criado um backup automatico em:
+  %LOCALAPPDATA%\Chameleon\MecchaLitePatch\Backups
+- A opcao Restaurar repoe exatamente os ficheiros que existiam antes.
+- O historico dos backups nao e apagado automaticamente.
+
+LIMITES DE SEGURANCA
+- Nao altera executaveis, DLL, ficheiros Steam, saves, rede, DRM ou anti-cheat.
+- Nao abre nem modifica os pacotes .pak, .ucas ou .utoc.
+- Se o jogo estiver aberto, aplicar/restaurar e bloqueado.
+
+NOTA
+O jogo e Unreal Engine 5.6, nao Unity. Por isso nao existem PlayerPrefs,
+QualitySettings, boot.config, globalgamemanagers nem uma pasta *_Data.
