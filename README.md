@@ -8,17 +8,32 @@ O jogo apresenta o preset `Low` na interface, mas pode guardar varios grupos de 
 
 ## Download
 
-Descarrega o ZIP pronto a usar na pagina de [Releases](https://github.com/jjoaotonesco-blip/meccha-chameleon-lite-patch/releases/latest).
+Descarrega o configurador grafico na pagina de [Releases](https://github.com/jjoaotonesco-blip/meccha-chameleon-lite-patch/releases/latest).
+
+### Configurador GUI v1.1
+
+O novo executavel permite editar e aplicar diretamente:
+
+- escala de renderizacao entre 40% e 100%;
+- mip bias e limite de VRAM para texturas;
+- distancia de visao e filtro anisotropico;
+- anti-aliasing, sombras, bloom, motion blur, AO, reflexos e Lumen;
+- depth of field e volumetric fog.
+
+Inclui presets `Ultra Lite`, `Lite` e `Balanced`, estado atual, acesso rapido a pasta de configuracao e restauro do backup original.
+
+O executavel e portatil, nao requer instalacao nem privilegios de administrador. O codigo-fonte encontra-se em `src/MecchaLiteConfigurator.cs`.
 
 ## Instalacao
 
 1. Abre o jogo uma vez e fecha-o.
-2. Extrai o ZIP da release.
-3. Executa `Abrir_MECCHA_Lite_Patch.cmd`.
-4. Escolhe `1 - Aplicar modo Lite`.
-5. Inicia o jogo normalmente pela Steam.
+2. Botao direito no ZIP descarregado, abre `Propriedades` e marca `Desbloquear`.
+3. Extrai o ZIP da release.
+4. Executa `MECCHA_Lite_Configurator_v1.1.exe`.
+5. Edita as opcoes ou escolhe um preset e carrega em `Aplicar`.
+6. Inicia o jogo normalmente pela Steam.
 
-O `.cmd` e o `.ps1` devem permanecer juntos na mesma pasta.
+A versao PowerShell original continua disponivel nas releases anteriores.
 
 ## O que altera
 

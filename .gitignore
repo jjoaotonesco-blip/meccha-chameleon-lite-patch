@@ -1,5 +1,6 @@
 *.tmp
 *.log
 Backups/
+dist/
 .DS_Store
 Thumbs.db
